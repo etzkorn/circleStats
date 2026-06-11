@@ -71,9 +71,9 @@ circle.recenter <- function(
         recenter.at = c("mean", "median")
 ){
     if(recenter.at == "mean"){
-        new.center <- circleStats::mean_circle(x, min.val = min.val, max.val = max.val, na.rm = FALSE)
+        new.center <- circleStats::mean_circle(x, min.val = min.val, max.val = max.val, na.rm = T)
     }else if(recenter.at == "median"){
-        new.center <- circleStats::median_circle(x, min.val = min.val, max.val = max.val, na.rm = FALSE)
+        new.center <- circleStats::median_circle(x, min.val = min.val, max.val = max.val, na.rm = T)
     }else if(is.numeric(recenter.at[1])){
         new.center <- recenter.at[1]
     }
